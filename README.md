@@ -18,7 +18,7 @@
 
 
 <span>
-  kimbank@kimbank.dev <br/><br/>
+  <!-- kimbank@kimbank.dev <br/><br/> -->
   안녕하세요. <br/>
   Hello. <br/>
   こんにちは。 <br/>
